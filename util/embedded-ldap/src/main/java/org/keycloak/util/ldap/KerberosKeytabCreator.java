@@ -65,6 +65,11 @@ public class KerberosKeytabCreator {
         main(args);
     }
 
+
+    //
+    public static void runThings(String[] args, Properties defaultProperties) throws Exception {
+            main(args);
+    }
     /**
      * Creates a keytab file for given principal.
      *
